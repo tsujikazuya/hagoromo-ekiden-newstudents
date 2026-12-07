@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>新入生案内ページ｜羽衣国際大学 女子駅伝部</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      * { box-sizing: border-box; }
+      :root {
+        --bg: #f4f6f8;
+        --surface: #ffffff;
+        --surface-2: #eceff3;
+        --ink: #16233c;
+        --ink-soft: #44536e;
+        --line: #d5dbe4;
+        --accent: #c62f2f;
+        --accent-ink: #a32424;
+        --accent-soft: #fbeeee;
+        --navy: #16233c;
+        --navy-ink: #ffffff;
+        --ok: #1e7a46;
+        --ok-soft: #e7f4ec;
+        --warn-bg: #fdf3e3;
+        --warn-ink: #7a4d00;
+        --warn-line: #e8cf9a;
+        --shadow: 0 1px 3px rgba(22, 35, 60, .08), 0 6px 18px rgba(22, 35, 60, .05);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1522;
+          --surface: #182238;
+          --surface-2: #212e47;
+          --ink: #eef2f8;
+          --ink-soft: #aebbd2;
+          --line: #33415e;
+          --accent: #e8604c;
+          --accent-ink: #ff9a8a;
+          --accent-soft: #3a2326;
+          --navy: #0a101d;
+          --navy-ink: #eef2f8;
+          --ok: #5cc78a;
+          --ok-soft: #173527;
+          --warn-bg: #38300f;
+          --warn-ink: #f2cd7e;
+          --warn-line: #6b5a26;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.25);
+        }
+      }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+        font-size: 16px;
+        line-height: 1.75;
+        -webkit-text-size-adjust: 100%;
+      }
+      h1, h2, h3, .gothic { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; }
+      a { color: var(--accent-ink); }
+      .wrap { max-width: 880px; margin: 0 auto; padding: 0 18px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--navy);
+        color: var(--navy-ink);
+        padding: 44px 0 40px;
+        border-bottom: 6px solid var(--accent);
+      }
+      .hero .team { font-size: .85rem; letter-spacing: .14em; font-weight: 700; opacity: .85; margin: 0 0 10px; }
+      .hero h1 { font-size: clamp(1.9rem, 6vw, 2.9rem); font-weight: 900; line-height: 1.25; margin: 0 0 14px; }
+      .hero h1 .yr { color: #ff8a75; }
+      .hero .lead { margin: 0; max-width: 34em; font-size: 1rem; opacity: .92; }
+      .draft-note {
+        margin-top: 22px;
+        background: rgba(255,255,255,.08);
+        border: 1px solid rgba(255,255,255,.25);
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-size: .88rem;
+        line-height: 1.6;
+      }
+      .draft-note strong { color: #ffb59f; }
+
+      /* ---------- Nav ---------- */
+      nav.toc {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      nav.toc .wrap { display: flex; flex-wrap: wrap; gap: 4px 2px; padding-top: 8px; padding-bottom: 8px; }
+      nav.toc a {
+        color: var(--ink-soft); text-decoration: none; font-size: .85rem; font-weight: 700;
+        padding: 6px 10px; border-radius: 999px; min-height: 36px; display: inline-flex; align-items: center;
+      }
+      nav.toc a:hover, nav.toc a:focus-visible { background: var(--surface-2); color: var(--ink); }
+
+      main { padding: 10px 0 30px; }
+      section { padding: 30px 0 6px; scroll-margin-top: 76px; }
+      .sec-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+      .sec-no {
+        font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; color: var(--accent);
+        font-size: 1rem; border: 2px solid var(--accent); border-radius: 8px;
+        padding: 0 8px; line-height: 1.7; flex: none;
+      }
+      h2 { font-size: 1.45rem; font-weight: 900; margin: 0; line-height: 1.4; }
+      .sec-sub { color: var(--ink-soft); margin: 4px 0 18px; font-size: .95rem; }
+      h3 { font-size: 1.08rem; font-weight: 900; margin: 26px 0 10px; }
+      p { margin: 0 0 12px; }
+      ul.plain { margin: 0 0 12px; padding-left: 1.3em; }
+      ul.plain li { margin-bottom: 4px; }
+
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow); padding: 20px;
+      }
+      .card + .card { margin-top: 14px; }
+
+      /* First three things */
+      .first3 { display: grid; gap: 12px; margin-top: 18px; }
+      @media (min-width: 640px) { .first3 { grid-template-columns: repeat(3, 1fr); } }
+      .first3 .item {
+        background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+        border-radius: 12px; padding: 16px; box-shadow: var(--shadow);
+      }
+      .first3 .n { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; color: var(--accent); font-size: .85rem; letter-spacing: .1em; }
+      .first3 p { margin: 6px 0 0; font-weight: 700; line-height: 1.55; }
+      .first3 a { font-size: .88rem; font-weight: 500; }
+
+      .coach {
+        display: flex; gap: 16px; align-items: flex-start;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 20px; box-shadow: var(--shadow); margin-top: 14px;
+      }
+      .coach .face {
+        flex: none; width: 54px; height: 54px; border-radius: 50%;
+        background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center;
+        font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.15rem;
+      }
+      @media (prefers-color-scheme: dark) { .coach .face { background: var(--surface-2); } }
+      .coach .who { font-size: .82rem; color: var(--ink-soft); margin: 0 0 4px; font-weight: 700; }
+      .coach p.msg { margin: 0; }
+
+      /* Deadlines strip */
+      .deadlines { margin-top: 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+      .deadlines h3 { margin: 0 0 10px; color: var(--accent-ink); font-size: 1rem; }
+      .deadlines ul { margin: 0; padding: 0; list-style: none; }
+      .deadlines li { display: flex; gap: 12px; padding: 7px 0; border-top: 1px dashed var(--line); }
+      .deadlines li:first-of-type { border-top: none; }
+      .deadlines .when { flex: none; font-weight: 900; font-family: "Zen Kaku Gothic New", sans-serif; min-width: 6.5em; }
+      .tag-tbd { display: inline-block; font-size: .72rem; font-weight: 700; background: var(--surface-2); color: var(--ink-soft); border-radius: 5px; padding: 1px 7px; vertical-align: middle; margin-left: 6px; }
+
+      /* Timeline */
+      .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+      .timeline::before { content: ""; position: absolute; left: 9px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+      .timeline li { position: relative; padding: 0 0 20px 38px; }
+      .timeline li:last-child { padding-bottom: 4px; }
+      .timeline .dot { position: absolute; left: 2px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface); border: 3px solid var(--ink-soft); }
+      .timeline li.hot .dot { border-color: var(--accent); background: var(--accent); }
+      .timeline .t-when { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.02rem; }
+      .timeline .t-what { color: var(--ink-soft); font-size: .94rem; }
+
+      /* Three conditions */
+      .cond3 { display: grid; gap: 12px; }
+      @media (min-width: 640px) { .cond3 { grid-template-columns: repeat(3, 1fr); } }
+      .cond {
+        background: var(--surface); border: 2px solid var(--accent); border-radius: 14px; padding: 18px; text-align: left;
+      }
+      .cond .c-n { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; color: var(--accent); font-size: .85rem; }
+      .cond h3 { margin: 4px 0 6px; font-size: 1.15rem; }
+      .cond p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
+      .alert {
+        border-radius: 12px; padding: 14px 18px; margin-top: 14px; font-size: .95rem;
+        background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink);
+      }
+      .alert strong { font-weight: 900; }
+
+      /* Steps */
+      ol.steps { list-style: none; counter-reset: st; margin: 0; padding: 0; }
+      ol.steps li { counter-increment: st; position: relative; padding: 12px 0 12px 52px; border-top: 1px solid var(--line); }
+      ol.steps li:first-child { border-top: none; }
+      ol.steps li::before {
+        content: counter(st); position: absolute; left: 0; top: 12px;
+        width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff;
+        font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900;
+        display: flex; align-items: center; justify-content: center;
+      }
+      @media (prefers-color-scheme: dark) { ol.steps li::before { background: var(--surface-2); color: var(--ink); } }
+      ol.steps b { display: block; }
+      ol.steps span { color: var(--ink-soft); font-size: .93rem; }
+
+      /* Download rows */
+      .dl-list { list-style: none; margin: 0; padding: 0; }
+      .dl-list li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+      .dl-list li:first-child { border-top: none; }
+      .dl-list .doc { font-weight: 700; flex: 1 1 220px; }
+      .dl-list .doc small { display: block; font-weight: 400; color: var(--ink-soft); font-size: .85rem; }
+      .soon {
+        flex: none; font-size: .8rem; font-weight: 700; color: var(--ink-soft);
+        border: 1.5px dashed var(--line); border-radius: 999px; padding: 5px 14px;
+      }
+
+      /* Checklist */
+      .progress-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+      .progress-track { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+      .progress-fill { height: 100%; width: 0%; background: var(--ok); border-radius: 999px; transition: width .3s ease; }
+      @media (prefers-reduced-motion: reduce) { .progress-fill { transition: none; } }
+      .progress-label { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; white-space: nowrap; }
+      ul.checklist { list-style: none; margin: 0; padding: 0; }
+      ul.checklist li { border-top: 1px solid var(--line); }
+      ul.checklist li:first-child { border-top: none; }
+      ul.checklist label { display: flex; gap: 14px; align-items: flex-start; padding: 14px 4px; cursor: pointer; min-height: 48px; }
+      ul.checklist input[type="checkbox"] { width: 24px; height: 24px; flex: none; margin-top: 3px; accent-color: var(--ok); cursor: pointer; }
+      ul.checklist .item-name { font-weight: 700; display: block; line-height: 1.5; }
+      ul.checklist .item-meta { color: var(--ink-soft); font-size: .87rem; display: block; }
+      ul.checklist input:checked ~ .txt .item-name { color: var(--ink-soft); text-decoration: line-through; }
+      .fineprint { font-size: .85rem; color: var(--ink-soft); margin-top: 12px; }
+
+      /* App cards */
+      .apps { display: grid; gap: 12px; }
+      @media (min-width: 640px) { .apps { grid-template-columns: repeat(3, 1fr); } }
+      .app-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .app-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+      .app-card p { font-size: .9rem; color: var(--ink-soft); flex: 1; }
+      .app-card a.open {
+        display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+        background: var(--navy); color: #fff; text-decoration: none; font-weight: 700; border-radius: 10px; padding: 8px 14px; font-size: .92rem;
+      }
+      @media (prefers-color-scheme: dark) { .app-card a.open { background: var(--surface-2); color: var(--ink); } }
+
+      /* Bring list */
+      .bring { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; padding: 0; list-style: none; }
+      .bring li { background: var(--surface-2); border-radius: 999px; padding: 6px 14px; font-size: .9rem; font-weight: 700; }
+
+      .kv { width: 100%; border-collapse: collapse; }
+      .kv th, .kv td { text-align: left; padding: 11px 8px; border-top: 1px solid var(--line); vertical-align: top; }
+      .kv tr:first-child th, .kv tr:first-child td { border-top: none; }
+      .kv th { width: 34%; font-weight: 700; }
+
+      /* FAQ */
+      .faq-group { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; margin: 24px 0 8px; font-size: 1rem; color: var(--accent-ink); }
+      details.faq { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; overflow: hidden; }
+      details.faq summary {
+        cursor: pointer; font-weight: 700; padding: 14px 18px; list-style: none;
+        display: flex; gap: 10px; align-items: flex-start; min-height: 48px;
+      }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary::before { content: "Q"; font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; color: var(--accent); flex: none; }
+      details.faq summary::after { content: "＋"; margin-left: auto; color: var(--ink-soft); flex: none; font-weight: 400; }
+      details.faq[open ] summary::after { content: "－"; }
+      details.faq .a { padding: 0 18px 16px 44px; color: var(--ink-soft); font-size: .95rem; }
+      details.faq .a p { margin: 0 0 8px; }
+      details.faq .a p:last-child { margin-bottom: 0; }
+
+      /* Contact */
+      .contact-card { background: var(--navy); color: var(--navy-ink); border-radius: 16px; padding: 26px 22px; }
+      .contact-card h2 { color: #fff; }
+      @media (prefers-color-scheme: dark) { .contact-card h2 { color: var(--ink); } }
+      .contact-card p { opacity: .92; }
+      .contact-card .form-slot {
+        margin-top: 16px; background: rgba(255,255,255,.07); border: 1.5px dashed rgba(255,255,255,.4);
+        border-radius: 12px; padding: 18px; text-align: center;
+      }
+      .contact-card .form-slot .big { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.05rem; display: block; margin-bottom: 4px; }
+      .contact-card .form-slot span { font-size: .88rem; opacity: .85; }
+
+      footer { border-top: 1px solid var(--line); margin-top: 44px; padding: 24px 0 40px; color: var(--ink-soft); font-size: .88rem; }
+      footer p { margin: 0 0 6px; }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <div class="wrap">
+        <p class="team">羽衣国際大学 女子駅伝部</p>
+        <h1><span class="yr">2027年度</span> 新入生案内</h1>
+        <p class="lead">合格おめでとうございます。入学までに必要な手続き・提出物・練習参加の準備を、このページにまとめました。上から順に確認してください。</p>
+        <div class="draft-note"><strong>試作版です。</strong>「未定」と書かれた日程・書類名は、決まり次第このページに反映します。内容が変わることがあるため、直前の案内もあわせて確認してください。</div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="目次">
+      <div class="wrap">
+        <a href="#top-todo">まずやること</a>
+        <a href="#schedule">スケジュール</a>
+        <a href="#permit">3月の許可・保険</a>
+        <a href="#checklist">提出物</a>
+        <a href="#setup">チーム参加の準備</a>
+        <a href="#practice">練習について</a>
+        <a href="#dorm">寮・生活</a>
+        <a href="#health">健康・安全</a>
+        <a href="#cost">費用・支給品</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">質問・連絡</a>
+      </div>
+    </nav>
+
+    <main class="wrap">
+
+      <!-- 1. まずやること -->
+      <section id="top-todo">
+        <div class="sec-head"><span class="sec-no">1</span><h2>まずやること</h2></div>
+        <p class="sec-sub">入学までの流れは、この3つから始まります。</p>
+        <div class="first3">
+          <div class="item">
+            <span class="n">STEP 1</span>
+            <p>3月の練習参加に必要な「許可」と「保険」を確認する</p>
+            <a href="#permit">手続きの詳細へ →</a>
+          </div>
+          <div class="item">
+            <span class="n">STEP 2</span>
+            <p>提出物チェックリストで、締切と提出先を確認する</p>
+            <a href="#checklist">チェックリストへ →</a>
+          </div>
+          <div class="item">
+            <span class="n">STEP 3</span>
+            <p>LINEとチームのアプリを使えるようにする</p>
+            <a href="#setup">導入手順へ →</a>
+          </div>
+        </div>
+
+        <div class="coach">
+          <div class="face" aria-hidden="true">辻</div>
+          <div>
+            <p class="who">監督より｜羽衣国際大学女子駅伝部 監督　辻 和哉</p>
+            <p class="msg">合格おめでとうございます。入学前の準備は、このページの順番どおりに進めれば大丈夫です。分からないことは一人で抱えず、質問フォームから聞いてください。3月にグラウンドで会えるのを楽しみにしています。</p>
+          </div>
+        </div>
+
+        <div class="deadlines">
+          <h3>直近の締切（日付順）</h3>
+          <ul>
+            <li><span class="when">2月上旬<span class="tag-tbd">案</span></span><span>高校の顧問の先生への相談を終える</span></li>
+            <li><span class="when">2月中旬<span class="tag-tbd">案</span></span><span>許可書（学校長・顧問）の提出締切</span></li>
+            <li><span class="when">参加の1週間前</span><span>スポーツ安全保険の加入申込・掛金の締切</span></li>
+            <li><span class="when">未定</span><span>入寮日・入学式などの日程は決まり次第掲載します</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. スケジュール -->
+      <section id="schedule">
+        <div class="sec-head"><span class="sec-no">2</span><h2>入学前スケジュール</h2></div>
+        <p class="sec-sub">合格から入学・初回練習までの流れです。3月の練習参加には、許可と保険の両方が必要です（次の項目）。</p>
+        <div class="card">
+          <ol class="timeline">
+            <li><span class="dot"></span><div class="t-when">合格後</div><div class="t-what">このページで入学までの全体像を確認。大学公式の入学手続きは、大学からの案内どおりに進めてください。</div></li>
+            <li><span class="dot"></span><div class="t-when">1月中</div><div class="t-what">案内と書類を配布します。許可手続きに必要な書類（依頼文・参加計画書・許可書の様式・保護者同意書）を渡します。</div></li>
+            <li><span class="dot"></span><div class="t-when">2月上旬</div><div class="t-what">高校の顧問の先生へ相談を完了してください。</div></li>
+            <li><span class="dot"></span><div class="t-when">2月中旬</div><div class="t-what">許可書の提出締切（案）。あわせてスポーツ安全保険の加入手続きを進めます。</div></li>
+            <li class="hot"><span class="dot"></span><div class="t-when">3月</div><div class="t-what">許可と保険がそろった人から、練習に参加できます。そろわない場合は見学のみです。</div></li>
+            <li><span class="dot"></span><div class="t-when">入学前後<span class="tag-tbd">日程未定</span></div><div class="t-what">入寮・入学式・チーム全体の初回練習の日程は、決まり次第このページとLINEで連絡します。</div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. 許可・保険 -->
+      <section id="permit">
+        <div class="sec-head"><span class="sec-no">3</span><h2>3月の練習参加：許可と保険</h2></div>
+        <p class="sec-sub">入学前の3月に練習へ参加するには、次の3点セットがすべて必要です。1つでも欠けると参加できず、見学のみとなります。</p>
+        <div class="cond3">
+          <div class="cond">
+            <span class="c-n">条件 1</span>
+            <h3>学校長の許可</h3>
+            <p>在学中の高校の学校長からの許可が必要です。大学から高校宛の依頼文と参加計画書を用意します。</p>
+          </div>
+          <div class="cond">
+            <span class="c-n">条件 2</span>
+            <h3>顧問の許可</h3>
+            <p>高校の部活動顧問の先生の許可が必要です。まずは顧問の先生へ相談してください。</p>
+          </div>
+          <div class="cond">
+            <span class="c-n">条件 3</span>
+            <h3>スポーツ安全保険の加入</h3>
+            <p>入学前の練習は大学の保険対象外となる場合があるため、スポーツ安全保険への加入を参加条件とします。</p>
+          </div>
+        </div>
+
+        <h3>許可を取る流れ</h3>
+        <div class="card">
+          <ol class="steps">
+            <li><b>本人が顧問の先生に相談する</b><span>大学が用意する「練習参加依頼文」と「参加計画書」を顧問の先生に渡してください。</span></li>
+            <li><b>顧問 → 学校長の許可</b><span>顧問の先生を通じて、学校長の許可を受けます。</span></li>
+            <li><b>許可書のコピーを大学へ提出</b><span>学校長・顧問の確認が入った許可書を提出してください。提出締切は2月中旬（案）です。</span></li>
+            <li><b>参加日を確定</b><span>大学側で提出を確認し、保険の加入が確認できたら、参加できる日を連絡します。</span></li>
+          </ol>
+        </div>
+
+        <h3>大学が用意する書類</h3>
+        <div class="card">
+          <ul class="dl-list">
+            <li><span class="doc">練習参加依頼文（学校長宛）<small>大学から高校へ、練習参加をお願いする文書</small></span><span class="soon">ダウンロード準備中</span></li>
+            <li><span class="doc">参加計画書<small>期間・場所・練習内容・指導体制・連絡先を記載</small></span><span class="soon">ダウンロード準備中</span></li>
+            <li><span class="doc">許可書の様式<small>学校長・顧問の確認欄つき</small></span><span class="soon">ダウンロード準備中</span></li>
+            <li><span class="doc">保護者同意書<small>保護者の方の署名が必要です</small></span><span class="soon">ダウンロード準備中</span></li>
+          </ul>
+        </div>
+
+        <h3>スポーツ安全保険について</h3>
+        <div class="card">
+          <table class="kv">
+            <tr><th>保険</th><td>スポーツ安全保険（スポーツ安全協会）</td></tr>
+            <tr><th>加入区分</th><td>C区分（高校生以上・スポーツ活動）</td></tr>
+            <tr><th>掛金</th><td>1人 年額 2,000円</td></tr>
+            <tr><th>加入方法</th><td>個人では加入できません。4名以上の団体加入のため、大学チームを団体として「スポ安ネット」で一括手続きします</td></tr>
+            <tr><th>保険期間</th><td>年度単位（4月1日〜翌年3月31日）。月割りはありません</td></tr>
+            <tr><th>補償の開始</th><td>掛金を支払った<strong>翌日の0時</strong>から。前日申込では初回練習に間に合いません</td></tr>
+            <tr><th>申込締切</th><td>初回参加日の<strong>1週間前</strong>まで</td></tr>
+          </table>
+        </div>
+        <div class="alert"><strong>3月に加入する場合の注意：</strong>3月に加入すると、その保険は3月31日で一度終了し、4月から新しい年度分（2,000円）をもう一度払うことになります。年度をまたぐため二重の支払いになる点、あらかじめご承知おきください（保護者の方もご確認ください）。</div>
+      </section>
+
+      <!-- 4. 提出物チェックリスト -->
+      <section id="checklist">
+        <div class="sec-head"><span class="sec-no">4</span><h2>提出物チェックリスト</h2></div>
+        <p class="sec-sub">提出が済んだものにチェックを入れて使ってください。チェックはこの端末の画面上だけの目安で、正式な提出状況は大学側で確認します。</p>
+        <div class="card">
+          <div class="progress-row">
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+            <span class="progress-label" id="progressLabel">0 / 7 済み</span>
+          </div>
+          <ul class="checklist" id="checklistItems">
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">許可書（学校長・顧問の確認入り）</span><span class="item-meta">提出先：大学（部）／締切：2月中旬（案）／コピー可</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">保護者同意書</span><span class="item-meta">提出先：大学（部）／保護者の署名が必要</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">スポーツ安全保険 加入申込＋掛金 2,000円</span><span class="item-meta">提出先：大学（部）で一括手続き／締切：初回参加日の1週間前</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">健康診断の結果</span><span class="item-meta">提出方法・時期：未定（決まり次第掲載）</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">既往歴・服薬の申告</span><span class="item-meta">専用フォームから提出（このページには載せません）／フォームは準備中</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">LINEの友だち追加</span><span class="item-meta">監督からの招待（QRコードまたはリンク）で友だち追加し、表示名を設定する</span></span></label></li>
+            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">大学公式の入学手続き書類</span><span class="item-meta">大学からの案内を確認し、公式の締切どおりに提出する</span></span></label></li>
+          </ul>
+          <p class="fineprint">※ 未加入の場合、許可があっても練習には参加できません（見学のみ）。</p>
+        </div>
+      </section>
+
+      <!-- 5. チーム参加の準備 -->
+      <section id="setup">
+        <div class="sec-head"><span class="sec-no">5</span><h2>チーム参加の準備</h2></div>
+        <p class="sec-sub">連絡はLINE、記録は3つのアプリを使います。入学までに使えるようにしておいてください。</p>
+        <h3>LINE（連絡の中心）</h3>
+        <div class="card">
+          <ol class="steps">
+            <li><b>友だち追加する</b><span>監督からLINEの招待（QRコードまたはリンク）を送ります。届いたら早めに友だち追加してください。</span></li>
+            <li><b>表示名を設定する</b><span>LINEの表示名は本名で統一してください（チーム内で誰か分かるように）。</span></li>
+            <li><b>通知をオンにする</b><span>練習日程の変更など大事な連絡が届きます。通知はオンにしておいてください。</span></li>
+          </ol>
+        </div>
+        <h3>使うアプリ</h3>
+        <div class="apps">
+          <div class="app-card">
+            <h3>駅伝アプリ</h3>
+            <p>毎朝のコンディション（疲労・痛み・睡眠など）の記録と、練習メニューの確認に使います。</p>
+            <a class="open" href="https://hagoromo-ekiden-app.vercel.app" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
+          <div class="app-card">
+            <h3>W-upアプリ</h3>
+            <p>その日の体調に合わせたウォームアップメニューを自動で組み立てるアプリです。練習前に使います。</p>
+            <a class="open" href="https://tsujikazuya.github.io/runner-warmup-app/" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
+          <div class="app-card">
+            <h3>栄養アプリ</h3>
+            <p>体重と練習量から、その日に必要な栄養と食事のタイミングを提案します。食事の記録にも使います。</p>
+            <a class="open" href="https://tsujikazuya.github.io/hagoromo-nutrition-app/" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 練習について -->
+      <section id="practice">
+        <div class="sec-head"><span class="sec-no">6</span><h2>練習について</h2></div>
+        <p class="sec-sub">3月の練習は、許可と保険がそろった人から参加できます。具体的な日時・場所は決まり次第、このページとLINEで連絡します。</p>
+        <div class="card">
+          <table class="kv">
+            <tr><th>初回参加</th><td>3月〜（許可書の提出と保険加入が確認できた人から）<span class="tag-tbd">日時・場所 未定</span></td></tr>
+            <tr><th>集合</th><td>開始時刻に走り始められるよう、余裕を持って集合してください。詳しい集合場所はLINEで連絡します</td></tr>
+            <tr><th>欠席・遅刻</th><td>分かった時点で、LINEで監督へ事前に連絡してください。当日の体調不良も同様です</td></tr>
+          </table>
+          <h3>持ち物</h3>
+          <ul class="bring">
+            <li>ランニングシューズ</li>
+            <li>練習着</li>
+            <li>着替え</li>
+            <li>タオル</li>
+            <li>飲み物</li>
+            <li>防寒着（3月は冷えます）</li>
+            <li>時計（持っている人）</li>
+          </ul>
+          <p class="fineprint">シューズ・ウェアの指定や支給品については「費用・支給品」の項目を確認してください。</p>
+        </div>
+      </section>
+
+      <!-- 7. 寮・生活 -->
+      <section id="dorm">
+        <div class="sec-head"><span class="sec-no">7</span><h2>寮・生活</h2></div>
+        <p class="sec-sub">入寮の日程と、寮で必要になるものの案内です。詳細は決まり次第この項目に追加します。</p>
+        <div class="card">
+          <table class="kv">
+            <tr><th>入寮日</th><td>未定（決まり次第掲載します）</td></tr>
+            <tr><th>食事</th><td>寮では自炊が中心です。栄養アプリで食事の記録とサポートを行います</td></tr>
+            <tr><th>生活ルール</th><td>門限などの生活ルールは、入寮案内でお知らせします</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <!-- 8. 健康・安全 -->
+      <section id="health">
+        <div class="sec-head"><span class="sec-no">8</span><h2>健康・安全</h2></div>
+        <p class="sec-sub">安心して練習に参加するための確認事項です。</p>
+        <div class="card">
+          <ul class="plain">
+            <li><strong>健康診断：</strong>結果の提出方法と時期は未定です。決まり次第、このページとLINEで連絡します。</li>
+            <li><strong>既往歴・服薬の申告：</strong>ケガの既往や服用中の薬がある場合は、専用フォームから事前に申告してください。個人情報のため、このページには掲載しません（フォームは準備中です）。</li>
+            <li><strong>保険：</strong>3月の練習参加にはスポーツ安全保険の加入が必須です（<a href="#permit">項目3</a>）。入学後の保険については入学時に案内します。</li>
+            <li><strong>体調の記録：</strong>毎朝のコンディションは駅伝アプリに記録します。痛みが強い日は無理をせず、まず監督に相談してください。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 9. 費用・支給品 -->
+      <section id="cost">
+        <div class="sec-head"><span class="sec-no">9</span><h2>費用・支給品</h2></div>
+        <p class="sec-sub">入学前に確定している費用は保険の掛金のみです。その他は決まり次第掲載します。</p>
+        <div class="card">
+          <table class="kv">
+            <tr><th>スポーツ安全保険</th><td>年額 2,000円（3月加入の場合、4月に次年度分が再度必要です）</td></tr>
+            <tr><th>部費</th><td>未定（決まり次第掲載します）</td></tr>
+            <tr><th>遠征費</th><td>未定（目安が決まり次第掲載します）</td></tr>
+            <tr><th>ユニフォーム・ジャージ等</th><td>支給／購入の区分は未定（決まり次第掲載します）</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <!-- 10. FAQ -->
+      <section id="faq">
+        <div class="sec-head"><span class="sec-no">10</span><h2>よくある質問</h2></div>
+        <p class="sec-sub">入学前によくある質問をまとめました。ここにない質問は<a href="#contact">質問フォーム</a>からどうぞ。同じ質問が重なったら、このFAQに追加していきます。</p>
+
+        <p class="faq-group">入学前・許可について</p>
+        <details class="faq"><summary>3月から練習に参加できますか？</summary><div class="a"><p>高校の学校長の許可・顧問の許可・スポーツ安全保険の加入、この3つがそろえば参加できます。そろわない場合は見学のみとなります。</p></div></details>
+        <details class="faq"><summary>許可はどうやって取ればいいですか？</summary><div class="a"><p>まず高校の顧問の先生に相談し、大学が用意する依頼文と参加計画書を渡してください。顧問の先生を通じて学校長の許可を受け、許可書のコピーを大学へ提出します。流れは<a href="#permit">項目3</a>にまとめています。</p></div></details>
+        <details class="faq"><summary>保険料はいくらですか？いつ払いますか？</summary><div class="a"><p>スポーツ安全保険の掛金は1人年額2,000円です。大学チームで一括手続きをするため、申込と掛金は初回参加日の1週間前までに済ませてください。</p></div></details>
+        <details class="faq"><summary>3月に加入すると保険料が二重になると聞きました</summary><div class="a"><p>そのとおりです。保険期間は年度単位（4月1日〜翌年3月31日）のため、3月に加入した分は3月31日で終了し、4月から次年度分2,000円が再度必要になります。月割りはありません。</p></div></details>
+        <details class="faq"><summary>保険はいつから効きますか？</summary><div class="a"><p>掛金を支払った翌日の0時からです。前日に申し込んでも初回練習には間に合わないため、締切を参加の1週間前に設定しています。</p></div></details>
+
+        <p class="faq-group">練習について</p>
+        <details class="faq"><summary>初回練習はいつ・どこですか？</summary><div class="a"><p>3月から、許可と保険がそろった人順に参加できます。具体的な日時と場所は未定で、決まり次第このページとLINEで連絡します。</p></div></details>
+        <details class="faq"><summary>練習には何を持っていけばいいですか？</summary><div class="a"><p>ランニングシューズ、練習着、着替え、タオル、飲み物、防寒着です。3月は冷えるので防寒着を忘れずに。<a href="#practice">項目6</a>に一覧があります。</p></div></details>
+        <details class="faq"><summary>練習を休む・遅れる場合はどうすればいいですか？</summary><div class="a"><p>分かった時点でLINEで監督へ連絡してください。当日の体調不良も、無理をせず先に連絡してください。</p></div></details>
+        <details class="faq"><summary>シューズやウェアに指定はありますか？</summary><div class="a"><p>支給品と各自で購入するものの区分は現在調整中です。決まり次第<a href="#cost">項目9</a>に掲載します。それまでは手持ちのもので大丈夫です。</p></div></details>
+
+        <p class="faq-group">寮・食事について</p>
+        <details class="faq"><summary>入寮日はいつですか？</summary><div class="a"><p>未定です。決まり次第このページに掲載し、LINEでも連絡します。</p></div></details>
+        <details class="faq"><summary>寮の食事はどうなりますか？</summary><div class="a"><p>寮では自炊が中心です。栄養アプリで食事の記録とサポートを行い、無理なく続けられる形を一緒に作っていきます。詳しくは入寮案内でお知らせします。</p></div></details>
+
+        <p class="faq-group">ケガ・体調について</p>
+        <details class="faq"><summary>ケガの既往や持病がある場合は？</summary><div class="a"><p>専用フォームから事前に申告してください（フォームは準備中）。内容を確認したうえで、練習への参加の仕方を監督と相談して決めます。</p></div></details>
+        <details class="faq"><summary>練習中にケガをしたらどうなりますか？</summary><div class="a"><p>まず監督に知らせてください。スポーツ安全保険の補償対象となる場合があります。3月の参加に保険加入が必須なのはこのためです。</p></div></details>
+
+        <p class="faq-group">保護者の方へ</p>
+        <details class="faq"><summary>入学前にかかる費用を教えてください</summary><div class="a"><p>確定しているのはスポーツ安全保険の掛金 年額2,000円です（3月加入の場合、4月に次年度分が再度必要です）。部費・遠征費などは決まり次第<a href="#cost">項目9</a>に掲載します。</p></div></details>
+        <details class="faq"><summary>質問はどこからできますか？</summary><div class="a"><p>下の質問フォームからお願いします。回答の目安は2日以内です。緊急の連絡はフォームではなく、電話またはLINEでお願いします。</p></div></details>
+      </section>
+
+      <!-- 11. 質問・連絡 -->
+      <section id="contact">
+        <div class="contact-card">
+          <div class="sec-head"><span class="sec-no" style="border-color:#fff;color:#fff;">11</span><h2>質問・連絡</h2></div>
+          <p>分からないことがあれば、質問フォームから送ってください。名前・カテゴリ（入学前／練習／寮・食事／ケガ・体調／その他）・質問内容・返信先を書いて送信してください。回答の目安は<strong>2日以内</strong>です。</p>
+          <p>ケガなど<strong>緊急の連絡はフォームを使わず</strong>、電話またはLINEで監督へ直接連絡してください。</p>
+          <div class="form-slot">
+            <span class="big">質問フォーム</span>
+            <span>フォームのリンクは準備中です。設置でき次第、ここから開けるようになります。</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>羽衣国際大学 女子駅伝部｜2027年度 新入生案内（試作版）</p>
+        <p>大学公式の入学手続きについては、大学からの案内・公式サイトを確認してください。チームの活動については<a href="https://hgmekiden.vercel.app" target="_blank" rel="noopener">チーム公式サイト</a>もご覧ください。</p>
+        <p>このページには、個人情報や個別の提出状況・コンディション情報は掲載していません。</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var boxes = document.querySelectorAll('#checklistItems input[type="checkbox"]');
+        var fill = document.getElementById('progressFill');
+        var label = document.getElementById('progressLabel');
+        function update() {
+          var done = 0;
+          boxes.forEach(function (b) { if (b.checked) done++; });
+          label.textContent = done + ' / ' + boxes.length + ' 済み';
+          fill.style.width = (boxes.length ? (done / boxes.length) * 100 : 0) + '%';
+        }
+        boxes.forEach(function (b) { b.addEventListener('change', update); });
+        update();
+      })();
+    </script>
+  </body>
+</html>
