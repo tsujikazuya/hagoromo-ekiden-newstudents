@@ -117,7 +117,7 @@
 
       /* First three things */
       .first3 { display: grid; gap: 12px; margin-top: 18px; }
-      @media (min-width: 640px) { .first3 { grid-template-columns: repeat(3, 1fr); } }
+      @media (min-width: 640px) { .first3 { grid-template-columns: repeat(2, 1fr); } }
       .first3 .item {
         background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent);
         border-radius: 12px; padding: 16px; box-shadow: var(--shadow);
@@ -302,7 +302,7 @@
       <!-- 1. まずやること -->
       <section id="top-todo">
         <div class="sec-head"><span class="sec-no">1</span><h2>まずやること</h2></div>
-        <p class="sec-sub">入学までの流れは、この3つから始まります。</p>
+        <p class="sec-sub">入学までの流れは、この2つから始まります。</p>
         <div class="first3">
           <div class="item">
             <span class="n">STEP 1</span>
@@ -313,11 +313,6 @@
             <span class="n">STEP 2</span>
             <p>提出物チェックリストで、締切と提出先を確認する</p>
             <a href="#checklist">チェックリストへ →</a>
-          </div>
-          <div class="item">
-            <span class="n">STEP 3</span>
-            <p>公式LINEを友だち追加する</p>
-            <a href="#setup">導入手順へ →</a>
           </div>
         </div>
 
