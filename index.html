@@ -227,7 +227,7 @@
 
       /* Apps */
       .apps { display: grid; gap: 12px; margin-top: 14px; }
-      @media (min-width: 640px) { .apps { grid-template-columns: repeat(3, 1fr); } }
+      @media (min-width: 640px) { .apps { grid-template-columns: repeat(2, 1fr); } }
       .app-card {
         background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
         padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
@@ -494,7 +494,7 @@
       <!-- 6. チーム参加の準備 -->
       <section id="setup">
         <div class="sec-head"><span class="sec-no">6</span><h2>チーム参加の準備</h2></div>
-        <p class="sec-sub">連絡はLINE、毎日のコンディション記録などはチームのアプリを使います。入学までに使えるようにしておいてください。</p>
+        <p class="sec-sub">連絡はLINE、練習前のウォームアップと食事・栄養の確認にはチームのアプリを使います。入学までに使えるようにしておいてください。</p>
         <h3>LINE（連絡の中心）</h3>
         <div class="card">
           <ol class="steps">
@@ -505,21 +505,16 @@
         </div>
 
         <h3>使うアプリ</h3>
-        <p>チームでは次の3つのアプリを使います。いずれもスマートフォンのブラウザから開けます。使い方の詳しい案内は、チーム参加が始まるタイミングでLINEでも連絡します。</p>
+        <p>チームでは次の2つのアプリを使います。いずれも無料（Free）で使え、スマートフォンのブラウザから開けます。記録したデータは、使ったスマートフォンの中にだけ保存され、外部に送信されることはありません。使い方の詳しい案内は、チーム参加が始まるタイミングでLINEでも連絡します。</p>
         <div class="apps">
           <div class="app-card">
-            <p class="app-name">駅伝アプリ</p>
-            <p>毎日のコンディション（疲労・痛み・睡眠など）を記録するアプリです。練習メニューの確認や、InBodyの記録にも使います。</p>
-            <a class="app-link" href="https://hagoromo-ekiden-app.vercel.app" target="_blank" rel="noopener">アプリを開く</a>
-          </div>
-          <div class="app-card">
             <p class="app-name">W-upアプリ</p>
-            <p>その日の疲労や痛みの状態に合わせて、ウォームアップのメニューを組み立てるアプリです。練習前の準備に使います。</p>
+            <p>その日の疲労や痛みの状態に合わせて、ウォームアップのメニューを組み立てるアプリです。練習前の準備に使います。無料で使え、記録は使ったスマートフォンの中にだけ保存されます。</p>
             <a class="app-link" href="https://tsujikazuya.github.io/runner-warmup-app/" target="_blank" rel="noopener">アプリを開く</a>
           </div>
           <div class="app-card">
             <p class="app-name">栄養アプリ</p>
-            <p>体重と練習量に合わせた栄養の目標や食事のタイミングを確認し、食事の記録ができるアプリです。</p>
+            <p>体重と練習量に合わせた栄養の目標や食事のタイミングを確認し、食事の記録ができるアプリです。無料で使え、記録は使ったスマートフォンの中にだけ保存されます。</p>
             <a class="app-link" href="https://tsujikazuya.github.io/hagoromo-nutrition-app/" target="_blank" rel="noopener">アプリを開く</a>
           </div>
         </div>
