@@ -266,22 +266,6 @@
       .contact-card h2 { color: #fff; }
       @media (prefers-color-scheme: dark) { .contact-card h2 { color: var(--ink); } }
       .contact-card p { opacity: .92; }
-      .contact-card .form-slot {
-        margin-top: 16px; background: rgba(255,255,255,.07); border: 1.5px dashed rgba(255,255,255,.4);
-        border-radius: 12px; padding: 18px; text-align: center;
-      }
-      .contact-card .form-slot .big { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.05rem; display: block; margin-bottom: 4px; }
-      .contact-card .form-slot span { font-size: .88rem; opacity: .85; }
-      .line-add-btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-        min-height: 52px; padding: 12px 28px; margin-top: 14px;
-        background: #06c755; color: #ffffff; border-radius: 999px;
-        font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.05rem;
-        text-decoration: none;
-      }
-      .line-add-btn:hover, .line-add-btn:focus-visible { opacity: .88; }
-      .contact-card .line-id { display: block; margin-top: 12px; font-size: .9rem; opacity: .9; }
-
       footer { border-top: 1px solid var(--line); margin-top: 44px; padding: 24px 0 40px; color: var(--ink-soft); font-size: .88rem; }
       footer p { margin: 0 0 6px; }
     </style>
@@ -592,7 +576,7 @@
       <!-- 11. FAQ -->
       <section id="faq">
         <div class="sec-head"><span class="sec-no">11</span><h2>よくある質問</h2></div>
-        <p class="sec-sub">入学前によくある質問をまとめました。ここにない質問は<a href="#contact">公式LINE</a>でどうぞ。同じ質問が重なったら、このFAQに追加していきます。</p>
+        <p class="sec-sub">入学前によくある質問をまとめました。ここにない質問は<a href="#contact">「質問・連絡」</a>からどうぞ。同じ質問が重なったら、このFAQに追加していきます。</p>
 
         <p class="faq-group">入学前・許可について</p>
         <details class="faq"><summary>このページは誰向けですか？</summary><div class="a"><p>スポーツ推薦で羽衣国際大学に合格し、女子駅伝部に入部する新入生向けの案内です。すでにスポーツ推薦で合格している人を対象に、入学前の手続きと3月の練習参加の準備をまとめています。</p></div></details>
@@ -620,23 +604,17 @@
 
         <p class="faq-group">保護者の方へ</p>
         <details class="faq"><summary>入学前にかかる費用を教えてください</summary><div class="a"><p>スポーツ安全保険の掛金 年額2,000円（入学前は自己負担です。入学後は学友会費から支払われるため、学生の個人負担はありません）と、部費 月額1,000円のほか、ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点はすべて自己購入です（金額は未定）。遠征費などは決まり次第<a href="#cost">項目10</a>に掲載します。</p></div></details>
-        <details class="faq"><summary>質問はどこからできますか？</summary><div class="a"><p>チームの公式LINE（羽衣国際大学女子駅伝部）でお願いします。友だち追加のうえ、本名と質問内容を送ってください。回答の目安は2日以内です。ケガなど緊急の連絡は、公式LINEに加えて電話でもお願いします（監督 辻 和哉：電話 <a href="tel:08024551221">080-2455-1221</a>／メール <a href="mailto:tsuji.kazuya@gmail.com">tsuji.kazuya@gmail.com</a>）。なお、入学後は連絡の窓口がチームのホームページとチームLINEに変更になります。</p></div></details>
+        <details class="faq"><summary>質問はどこからできますか？</summary><div class="a"><p>監督 辻 和哉へ、電話またはメールでお願いします（電話 <a href="tel:08024551221">080-2455-1221</a>／メール <a href="mailto:ktsuji@hagoromo.ac.jp">ktsuji@hagoromo.ac.jp</a>）。本名と質問内容を伝えてください。回答の目安は2日以内です。ケガなど緊急の連絡は電話でお願いします。なお、入学後は連絡の窓口が選手対応のホームページとチームLINEに変更になります。</p></div></details>
       </section>
 
       <!-- 12. 質問・連絡 -->
       <section id="contact">
         <div class="contact-card">
           <div class="sec-head"><span class="sec-no" style="border-color:#fff;color:#fff;">12</span><h2>質問・連絡</h2></div>
-          <p>分からないことがあれば、チームの公式LINEから送ってください。友だち追加のうえ、本名と、カテゴリ（入学前／練習／寮・食事／ケガ・体調／その他）・質問内容を書いて送信してください。回答の目安は<strong>2日以内</strong>です。</p>
-          <p>ケガなど<strong>緊急の連絡は</strong>、公式LINEに加えて電話でも監督へ直接連絡してください。</p>
-          <p>監督 辻 和哉 電話：<a href="tel:08024551221" style="color:#ffb59f;font-weight:700;font-size:1.1rem;letter-spacing:.02em;">080-2455-1221</a><br>メール：<a href="mailto:tsuji.kazuya@gmail.com" style="color:#ffb59f;font-weight:700;">tsuji.kazuya@gmail.com</a></p>
-          <p><strong>入学後の連絡について：</strong>入学後は、連絡の窓口が<a href="https://hgmekiden.vercel.app" target="_blank" rel="noopener" style="color:#ffb59f;">羽衣国際大学女子駅伝部のホームページ</a>と<strong>チームLINE</strong>に変更になります。切り替えの時期と方法は、入学後にこの公式LINEでも案内します。</p>
-          <div class="form-slot">
-            <span class="big">羽衣国際大学女子駅伝部 公式LINE</span>
-            <span>下のボタンから友だち追加してください。スマートフォンで開くと、LINEアプリで追加画面が開きます。</span>
-            <a class="line-add-btn" href="https://line.me/R/ti/p/@608qyoka" target="_blank" rel="noopener">LINEで友だち追加する</a>
-            <span class="line-id">LINE ID：@608qyoka（LINEアプリの検索からも追加できます）</span>
-          </div>
+          <p>分からないことがあれば、監督へ電話またはメールで連絡してください。本名と、カテゴリ（入学前／練習／寮・食事／ケガ・体調／その他）・質問内容を伝えてください。回答の目安は<strong>2日以内</strong>です。</p>
+          <p>ケガなど<strong>緊急の連絡は</strong>、電話で監督へ直接連絡してください。</p>
+          <p>監督 辻 和哉<br>電話：<a href="tel:08024551221" style="color:#ffb59f;font-weight:700;font-size:1.1rem;letter-spacing:.02em;">080-2455-1221</a><br>メール：<a href="mailto:ktsuji@hagoromo.ac.jp" style="color:#ffb59f;font-weight:700;">ktsuji@hagoromo.ac.jp</a></p>
+          <p><strong>入学後の連絡について：</strong>入学後は、連絡の窓口が<a href="https://hgmekiden.vercel.app" target="_blank" rel="noopener" style="color:#ffb59f;">選手対応のホームページ（羽衣国際大学女子駅伝部）</a>と<strong>チームLINE</strong>に変更になります。切り替えの時期と方法は、入学後に案内します。</p>
         </div>
       </section>
 
