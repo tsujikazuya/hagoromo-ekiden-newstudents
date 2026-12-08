@@ -225,6 +225,22 @@
       ul.checklist input:checked ~ .txt .item-name { color: var(--ink-soft); text-decoration: line-through; }
       .fineprint { font-size: .85rem; color: var(--ink-soft); margin-top: 12px; }
 
+      /* Apps */
+      .apps { display: grid; gap: 12px; margin-top: 14px; }
+      @media (min-width: 640px) { .apps { grid-template-columns: repeat(3, 1fr); } }
+      .app-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      }
+      .app-card .app-name { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 1.05rem; margin: 0 0 6px; line-height: 1.45; }
+      .app-card p { font-size: .9rem; color: var(--ink-soft); margin: 0 0 16px; flex: 1; }
+      .app-link {
+        display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+        padding: 8px 14px; border-radius: 10px; background: var(--navy); color: var(--navy-ink);
+        text-decoration: none; font-weight: 700; font-size: .92rem;
+      }
+      .app-link:hover, .app-link:focus-visible { opacity: .88; }
+
       /* Bring list */
       .bring { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; padding: 0; list-style: none; }
       .bring li { background: var(--surface-2); border-radius: 999px; padding: 6px 14px; font-size: .9rem; font-weight: 700; }
@@ -478,7 +494,7 @@
       <!-- 6. チーム参加の準備 -->
       <section id="setup">
         <div class="sec-head"><span class="sec-no">6</span><h2>チーム参加の準備</h2></div>
-        <p class="sec-sub">連絡はLINEを使います。入学までに使えるようにしておいてください。</p>
+        <p class="sec-sub">連絡はLINE、毎日のコンディション記録などはチームのアプリを使います。入学までに使えるようにしておいてください。</p>
         <h3>LINE（連絡の中心）</h3>
         <div class="card">
           <ol class="steps">
@@ -486,6 +502,26 @@
             <li><b>表示名を設定する</b><span>LINEの表示名は本名で統一してください（チーム内で誰か分かるように）。</span></li>
             <li><b>通知をオンにする</b><span>練習日程の変更など大事な連絡が届きます。通知はオンにしておいてください。</span></li>
           </ol>
+        </div>
+
+        <h3>使うアプリ</h3>
+        <p>チームでは次の3つのアプリを使います。いずれもスマートフォンのブラウザから開けます。使い方の詳しい案内は、チーム参加が始まるタイミングでLINEでも連絡します。</p>
+        <div class="apps">
+          <div class="app-card">
+            <p class="app-name">駅伝アプリ</p>
+            <p>毎日のコンディション（疲労・痛み・睡眠など）を記録するアプリです。練習メニューの確認や、InBodyの記録にも使います。</p>
+            <a class="app-link" href="https://hagoromo-ekiden-app.vercel.app" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
+          <div class="app-card">
+            <p class="app-name">W-upアプリ</p>
+            <p>その日の疲労や痛みの状態に合わせて、ウォームアップのメニューを組み立てるアプリです。練習前の準備に使います。</p>
+            <a class="app-link" href="https://tsujikazuya.github.io/runner-warmup-app/" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
+          <div class="app-card">
+            <p class="app-name">栄養アプリ</p>
+            <p>体重と練習量に合わせた栄養の目標や食事のタイミングを確認し、食事の記録ができるアプリです。</p>
+            <a class="app-link" href="https://tsujikazuya.github.io/hagoromo-nutrition-app/" target="_blank" rel="noopener">アプリを開く</a>
+          </div>
         </div>
       </section>
 
