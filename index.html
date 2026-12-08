@@ -225,18 +225,6 @@
       ul.checklist input:checked ~ .txt .item-name { color: var(--ink-soft); text-decoration: line-through; }
       .fineprint { font-size: .85rem; color: var(--ink-soft); margin-top: 12px; }
 
-      /* App cards */
-      .apps { display: grid; gap: 12px; }
-      @media (min-width: 640px) { .apps { grid-template-columns: repeat(3, 1fr); } }
-      .app-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
-      .app-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
-      .app-card p { font-size: .9rem; color: var(--ink-soft); flex: 1; }
-      .app-card a.open {
-        display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
-        background: var(--navy); color: #fff; text-decoration: none; font-weight: 700; border-radius: 10px; padding: 8px 14px; font-size: .92rem;
-      }
-      @media (prefers-color-scheme: dark) { .app-card a.open { background: var(--surface-2); color: var(--ink); } }
-
       /* Bring list */
       .bring { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; padding: 0; list-style: none; }
       .bring li { background: var(--surface-2); border-radius: 999px; padding: 6px 14px; font-size: .9rem; font-weight: 700; }
@@ -323,7 +311,7 @@
           </div>
           <div class="item">
             <span class="n">STEP 3</span>
-            <p>LINEとチームのアプリを使えるようにする</p>
+            <p>LINEを使えるようにする</p>
             <a href="#setup">導入手順へ →</a>
           </div>
         </div>
@@ -353,7 +341,7 @@
         <p class="sec-sub">スポーツ推薦での合格から入学・初回練習までの流れです。3月の練習参加には、許可と保険の両方が必要です（次の項目）。</p>
         <div class="card">
           <ol class="timeline">
-            <li><span class="dot"></span><div class="t-when">スポーツ推薦で合格後</div><div class="t-what">合格が決まったら、まずこのページで入学までの全体像を確認してください。一般入試向けの案内とは手続きが異なる場合があるため、大学公式の入学手続きは大学からの案内どおりに進め、このページでは部独自の準備（許可・保険・LINE・アプリ）を確認してください。</div></li>
+            <li><span class="dot"></span><div class="t-when">スポーツ推薦で合格後</div><div class="t-what">合格が決まったら、まずこのページで入学までの全体像を確認してください。一般入試向けの案内とは手続きが異なる場合があるため、大学公式の入学手続きは大学からの案内どおりに進め、このページでは部独自の準備（許可・保険・LINE）を確認してください。</div></li>
             <li><span class="dot"></span><div class="t-when">1月中</div><div class="t-what">案内と書類を配布します。許可手続きに必要な書類（依頼文・許可書の様式・保護者同意書）を渡します。</div></li>
             <li><span class="dot"></span><div class="t-when">2月上旬</div><div class="t-what">高校の顧問の先生へ相談を完了してください。</div></li>
             <li><span class="dot"></span><div class="t-when">2月中旬</div><div class="t-what">許可書の提出締切（案）。あわせてスポーツ安全保険の加入手続きを進めます。</div></li>
@@ -446,7 +434,7 @@
       <!-- 5. チーム参加の準備 -->
       <section id="setup">
         <div class="sec-head"><span class="sec-no">5</span><h2>チーム参加の準備</h2></div>
-        <p class="sec-sub">連絡はLINE、記録は3つのアプリを使います。入学までに使えるようにしておいてください。</p>
+        <p class="sec-sub">連絡はLINEを使います。入学までに使えるようにしておいてください。</p>
         <h3>LINE（連絡の中心）</h3>
         <div class="card">
           <ol class="steps">
@@ -454,24 +442,6 @@
             <li><b>表示名を設定する</b><span>LINEの表示名は本名で統一してください（チーム内で誰か分かるように）。</span></li>
             <li><b>通知をオンにする</b><span>練習日程の変更など大事な連絡が届きます。通知はオンにしておいてください。</span></li>
           </ol>
-        </div>
-        <h3>使うアプリ</h3>
-        <div class="apps">
-          <div class="app-card">
-            <h3>駅伝アプリ</h3>
-            <p>毎朝のコンディション（疲労・痛み・睡眠など）の記録と、練習メニューの確認に使います。</p>
-            <a class="open" href="https://hagoromo-ekiden-app.vercel.app" target="_blank" rel="noopener">アプリを開く</a>
-          </div>
-          <div class="app-card">
-            <h3>W-upアプリ</h3>
-            <p>その日の体調に合わせたウォームアップメニューを自動で組み立てるアプリです。練習前に使います。</p>
-            <a class="open" href="https://tsujikazuya.github.io/runner-warmup-app/" target="_blank" rel="noopener">アプリを開く</a>
-          </div>
-          <div class="app-card">
-            <h3>栄養アプリ</h3>
-            <p>体重と練習量から、その日に必要な栄養と食事のタイミングを提案します。食事の記録にも使います。</p>
-            <a class="open" href="https://tsujikazuya.github.io/hagoromo-nutrition-app/" target="_blank" rel="noopener">アプリを開く</a>
-          </div>
         </div>
       </section>
 
@@ -506,7 +476,7 @@
         <div class="card">
           <table class="kv">
             <tr><th>入寮日</th><td>未定（決まり次第掲載します）</td></tr>
-            <tr><th>食事</th><td>寮では自炊が中心です。栄養アプリで食事の記録とサポートを行います</td></tr>
+            <tr><th>食事</th><td>寮では自炊が中心です</td></tr>
             <tr><th>生活ルール</th><td>門限などの生活ルールは、入寮案内でお知らせします</td></tr>
           </table>
         </div>
@@ -521,7 +491,7 @@
             <li><strong>健康診断：</strong>結果の提出方法と時期は未定です。決まり次第、このページとLINEで連絡します。</li>
             <li><strong>既往歴・服薬の申告：</strong>ケガの既往や服用中の薬がある場合は、専用フォームから事前に申告してください。個人情報のため、このページには掲載しません（フォームは準備中です）。</li>
             <li><strong>保険：</strong>3月の練習参加にはスポーツ安全保険の加入が必須です（<a href="#permit">項目3</a>）。入学前は掛金が自己負担ですが、入学後は学友会費から支払われるため、学生の個人負担はありません。</li>
-            <li><strong>体調の記録：</strong>毎朝のコンディションは駅伝アプリに記録します。痛みが強い日は無理をせず、まず監督に相談してください。</li>
+            <li><strong>体調の確認：</strong>毎朝のコンディションを確認し、痛みが強い日は無理をせず、まず監督に相談してください。</li>
           </ul>
         </div>
       </section>
@@ -567,7 +537,7 @@
 
         <p class="faq-group">寮・食事について</p>
         <details class="faq"><summary>入寮日はいつですか？</summary><div class="a"><p>未定です。決まり次第このページに掲載し、LINEでも連絡します。</p></div></details>
-        <details class="faq"><summary>寮の食事はどうなりますか？</summary><div class="a"><p>寮では自炊が中心です。栄養アプリで食事の記録とサポートを行い、無理なく続けられる形を一緒に作っていきます。詳しくは入寮案内でお知らせします。</p></div></details>
+        <details class="faq"><summary>寮の食事はどうなりますか？</summary><div class="a"><p>寮では自炊が中心です。無理なく続けられる形を一緒に作っていきます。詳しくは入寮案内でお知らせします。</p></div></details>
 
         <p class="faq-group">ケガ・体調について</p>
         <details class="faq"><summary>ケガの既往や持病がある場合は？</summary><div class="a"><p>専用フォームから事前に申告してください（フォームは準備中）。内容を確認したうえで、練習への参加の仕方を監督と相談して決めます。</p></div></details>
