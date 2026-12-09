@@ -198,6 +198,13 @@
         flex: none; font-size: .8rem; font-weight: 700; color: var(--ink-soft);
         border: 1.5px dashed var(--line); border-radius: 999px; padding: 5px 14px;
       }
+      .dl-btn {
+        flex: none; display: inline-flex; align-items: center; justify-content: center;
+        min-height: 44px; padding: 8px 20px; border-radius: 10px;
+        background: var(--navy); color: var(--navy-ink); text-decoration: none;
+        font-weight: 700; font-size: .92rem;
+      }
+      .dl-btn:hover, .dl-btn:focus-visible { opacity: .88; }
 
       /* Checklist */
       .progress-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
@@ -320,7 +327,7 @@
           <div class="face" aria-hidden="true">辻</div>
           <div>
             <p class="who">監督より｜羽衣国際大学女子駅伝部 監督　辻 和哉</p>
-            <p class="msg">スポーツ推薦での合格おめでとうございます。入学前の準備は、このページの順番どおりに進めれば大丈夫です。分からないことは一人で抱えず、公式LINEで聞いてください。3月に大学で会えるのを楽しみにしています。</p>
+            <p class="msg">スポーツ推薦での合格おめでとうございます。入学前の準備は、このページの順番どおりに進めれば大丈夫です。分からないことは一人で抱えず、電話またはメールで聞いてください。3月に大学で会えるのを楽しみにしています。</p>
           </div>
         </div>
 
@@ -328,7 +335,6 @@
           <h3>直近の締切（日付順）</h3>
           <ul>
             <li><span class="when">2月上旬<span class="tag-tbd">案</span></span><span>高校の顧問の先生への相談を終える</span></li>
-            <li><span class="when">2月中旬<span class="tag-tbd">案</span></span><span>許可書（学校長・顧問）の提出締切</span></li>
             <li><span class="when">参加の1週間前</span><span>スポーツ安全保険の加入申込・掛金の締切</span></li>
             <li><span class="when">未定</span><span>入寮日・入学式などの日程は決まり次第掲載します</span></li>
           </ul>
@@ -341,12 +347,12 @@
         <p class="sec-sub">スポーツ推薦での合格から入学・初回練習までの流れです。3月の練習参加には、許可と保険の両方が必要です（次の項目）。</p>
         <div class="card">
           <ol class="timeline">
-            <li><span class="dot"></span><div class="t-when">スポーツ推薦で合格後</div><div class="t-what">合格が決まったら、まずこのページで入学までの全体像を確認してください。一般入試向けの案内とは手続きが異なる場合があるため、大学公式の入学手続きは大学からの案内どおりに進め、このページでは部独自の準備（許可・保険・公式LINE）を確認してください。</div></li>
-            <li><span class="dot"></span><div class="t-when">1月中</div><div class="t-what">案内と書類を配布します。許可手続きに必要な書類（依頼文・許可書の様式・保護者同意書）を渡します。</div></li>
+            <li><span class="dot"></span><div class="t-when">スポーツ推薦で合格後</div><div class="t-what">合格が決まったら、まずこのページで入学までの全体像を確認してください。一般入試向けの案内とは手続きが異なる場合があるため、大学公式の入学手続きは大学からの案内どおりに進め、このページでは部独自の準備（許可・保険）を確認してください。</div></li>
+            <li><span class="dot"></span><div class="t-when">1月中</div><div class="t-what">案内と書類を配布します。許可手続きに必要な書類（依頼文・保護者同意書）を渡します。</div></li>
             <li><span class="dot"></span><div class="t-when">2月上旬</div><div class="t-what">高校の顧問の先生へ相談を完了してください。</div></li>
-            <li><span class="dot"></span><div class="t-when">2月中旬</div><div class="t-what">許可書の提出締切（案）。あわせてスポーツ安全保険の加入手続きを進めます。</div></li>
+            <li><span class="dot"></span><div class="t-when">2月中旬</div><div class="t-what">スポーツ安全保険の加入手続きを進めます。</div></li>
             <li class="hot"><span class="dot"></span><div class="t-when">3月</div><div class="t-what">許可と保険がそろった人から、練習に参加できます。そろわない場合は見学のみです。</div></li>
-            <li><span class="dot"></span><div class="t-when">入学前後<span class="tag-tbd">日程未定</span></div><div class="t-what">入寮・入学式・チーム全体の初回練習の日程は、決まり次第このページと公式LINEで連絡します。</div></li>
+            <li><span class="dot"></span><div class="t-when">入学前後<span class="tag-tbd">日程未定</span></div><div class="t-what">入寮・入学式・チーム全体の初回練習の日程は、決まり次第このページとメールで連絡します。</div></li>
           </ol>
         </div>
       </section>
@@ -359,11 +365,11 @@
         <h3>1月以降の予定｜入学前（2027年1月〜3月）</h3>
         <div class="card">
           <table class="year-table">
-            <tr><th>2027年<br>1月</th><td><strong>案内と書類の配布</strong>／練習参加に必要な書類（依頼文・許可書の様式・保護者同意書）を渡します。あわせて、このページで入学までの流れを確認してください</td></tr>
+            <tr><th>2027年<br>1月</th><td><strong>案内と書類の配布</strong>／練習参加に必要な書類（依頼文・保護者同意書）を渡します。あわせて、このページで入学までの流れを確認してください</td></tr>
             <tr><th>2027年<br>2月上旬</th><td><strong>高校の顧問の先生への相談を完了</strong>／大学が用意する依頼文を顧問の先生に渡してください</td></tr>
-            <tr><th>2027年<br>2月中旬<span class="tag-tbd">案</span></th><td><strong>許可書の提出締切</strong>（学校長・顧問の確認入り）／あわせてスポーツ安全保険の加入手続きを進めます</td></tr>
-            <tr><th>2027年<br>2月28日〜<br>3月5日</th><td><strong>奄美大島合宿</strong>／2月28日〜3月5日、奄美大島で合宿を行います。新入生の参加対象・参加方法などの詳細は、決まり次第このページと公式LINEで連絡します</td></tr>
-            <tr><th>2027年<br>3月</th><td><strong>入学前練習</strong>／許可と保険がそろった人から練習に参加できます（そろわない場合は見学のみ）。スポーツ安全保険の申込・掛金は初回参加日の1週間前まで。入寮・入学式の日程は決まり次第、このページと公式LINEで連絡します</td></tr>
+            <tr><th>2027年<br>2月中旬<span class="tag-tbd">案</span></th><td><strong>スポーツ安全保険の加入手続き</strong>を進めます</td></tr>
+            <tr><th>2027年<br>2月28日〜<br>3月5日</th><td><strong>奄美大島合宿</strong>／2月28日〜3月5日、奄美大島で合宿を行います。新入生の参加対象・参加方法などの詳細は、決まり次第このページとメールで連絡します</td></tr>
+            <tr><th>2027年<br>3月</th><td><strong>入学前練習</strong>／許可と保険がそろった人から練習に参加できます（そろわない場合は見学のみ）。スポーツ安全保険の申込・掛金は初回参加日の1週間前まで。入寮・入学式の日程は決まり次第、このページとメールで連絡します</td></tr>
           </table>
         </div>
         <p class="fineprint">※ 3月の練習参加の条件（許可・保険）の詳細は<a href="#permit">項目4</a>、提出物は<a href="#checklist">項目5</a>を確認してください。</p>
@@ -415,17 +421,15 @@
           <ol class="steps">
             <li><b>本人が顧問の先生に相談する</b><span>大学が用意する「練習参加依頼文」を顧問の先生に渡してください。</span></li>
             <li><b>顧問 → 学校長の許可</b><span>顧問の先生を通じて、学校長の許可を受けます。</span></li>
-            <li><b>許可書のコピーを大学へ提出</b><span>学校長・顧問の確認が入った許可書を提出してください。提出締切は2月中旬（案）です。</span></li>
-            <li><b>参加日を確定</b><span>大学側で提出を確認し、保険の加入が確認できたら、参加できる日を連絡します。</span></li>
+            <li><b>参加日を確定</b><span>許可と保険の加入が確認できたら、参加できる日を連絡します。</span></li>
           </ol>
         </div>
 
         <h3>大学が用意する書類</h3>
         <div class="card">
           <ul class="dl-list">
-            <li><span class="doc">練習参加依頼文（学校長宛）<small>大学から高校へ、練習参加をお願いする文書</small></span><span class="soon">ダウンロード準備中</span></li>
-            <li><span class="doc">許可書の様式<small>学校長・顧問の確認欄つき</small></span><span class="soon">ダウンロード準備中</span></li>
-            <li><span class="doc">保護者同意書<small>保護者の方の署名が必要です</small></span><span class="soon">ダウンロード準備中</span></li>
+            <li><span class="doc">練習参加依頼文（学校長宛）<small>大学から高校へ、練習参加をお願いする文書</small></span><a class="dl-btn" href="https://drive.google.com/uc?export=download&id=1r85sGafynPt7EuBgLeoMgfEMGj_omI_E">ダウンロード</a></li>
+            <li><span class="doc">保護者同意書<small>保護者の方の署名が必要です</small></span><a class="dl-btn" href="https://drive.google.com/uc?export=download&id=15Dqjj5iCfnT89OPwqagOPYVmHiyEWIYr">ダウンロード</a></li>
           </ul>
         </div>
 
@@ -435,6 +439,7 @@
             <tr><th>保険</th><td>スポーツ安全保険（スポーツ安全協会）</td></tr>
             <tr><th>加入区分</th><td>C区分（高校生以上・スポーツ活動）</td></tr>
             <tr><th>掛金</th><td>1人 年額 2,000円</td></tr>
+            <tr><th>支払い方法</th><td>決まり次第連絡します</td></tr>
             <tr><th>負担</th><td>入学前は自己負担です。入学後は学友会費から支払われるため、学生の個人負担はありません</td></tr>
             <tr><th>加入方法</th><td>個人では加入できません。4名以上の団体加入のため、大学チームを団体として「スポ安ネット」で一括手続きします</td></tr>
             <tr><th>保険期間</th><td>年度単位（4月1日〜翌年3月31日）。月割りはありません</td></tr>
@@ -452,10 +457,9 @@
         <div class="card">
           <div class="progress-row">
             <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-            <span class="progress-label" id="progressLabel">0 / 7 済み</span>
+            <span class="progress-label" id="progressLabel">0 / 6 済み</span>
           </div>
           <ul class="checklist" id="checklistItems">
-            <li><label><input type="checkbox" /><span class="txt"><span class="item-name">許可書（学校長・顧問の確認入り）</span><span class="item-meta">提出先：大学（部）／締切：2月中旬（案）／コピー可</span></span></label></li>
             <li><label><input type="checkbox" /><span class="txt"><span class="item-name">保護者同意書</span><span class="item-meta">提出先：大学（部）／保護者の署名が必要</span></span></label></li>
             <li><label><input type="checkbox" /><span class="txt"><span class="item-name">スポーツ安全保険 加入申込＋掛金 2,000円（入学前は自己負担）</span><span class="item-meta">提出先：大学（部）で一括手続き／締切：初回参加日の1週間前／入学後は学友会費から支払われ、個人負担はありません</span></span></label></li>
             <li><label><input type="checkbox" /><span class="txt"><span class="item-name">健康診断の結果</span><span class="item-meta">提出方法・時期：未定（決まり次第掲載）</span></span></label></li>
@@ -491,12 +495,12 @@
       <!-- 7. 練習について -->
       <section id="practice">
         <div class="sec-head"><span class="sec-no">7</span><h2>練習について</h2></div>
-        <p class="sec-sub">3月の練習は、許可と保険がそろった人から参加できます。具体的な日時・場所は決まり次第、このページと公式LINEで連絡します。</p>
+        <p class="sec-sub">3月の練習は、許可と保険がそろった人から参加できます。具体的な日時・場所は決まり次第、このページとメールで連絡します。</p>
         <div class="card">
           <table class="kv">
-            <tr><th>初回参加</th><td>3月〜（許可書の提出と保険加入が確認できた人から）<span class="tag-tbd">日時・場所 未定</span></td></tr>
-            <tr><th>集合</th><td>開始時刻に走り始められるよう、余裕を持って集合してください。詳しい集合場所は公式LINEで連絡します</td></tr>
-            <tr><th>欠席・遅刻</th><td>分かった時点で、公式LINEで監督へ事前に連絡してください。当日の体調不良も同様です</td></tr>
+            <tr><th>初回参加</th><td>3月〜（許可と保険加入が確認できた人から）<span class="tag-tbd">日時・場所 未定</span></td></tr>
+            <tr><th>集合</th><td>開始時刻に走り始められるよう、余裕を持って集合してください。詳しい集合場所は電話またはメールで連絡します</td></tr>
+            <tr><th>欠席・遅刻</th><td>分かった時点で、電話またはメールで監督へ事前に連絡してください。当日の体調不良も同様です</td></tr>
           </table>
           <h3>持ち物</h3>
           <ul class="bring">
@@ -543,18 +547,18 @@
       <!-- 10. 費用・支給品 -->
       <section id="cost">
         <div class="sec-head"><span class="sec-no">10</span><h2>費用・支給品</h2></div>
-        <p class="sec-sub">ウェア6点（ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツ）は、すべて自己購入です。採寸については個別に連絡します。金額・購入方法は決まり次第掲載します。</p>
+        <p class="sec-sub">ウェア6点（ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツ）は、すべて自己購入です。採寸については個別に連絡します。金額は決まり次第連絡します。</p>
         <div class="card">
           <table class="kv">
             <tr><th>スポーツ安全保険</th><td>年額 2,000円。入学前は自己負担です。入学後は学友会費から支払われるため、学生の個人負担はありません（3月加入の場合、4月からの次年度分も学友会費から支払われます）</td></tr>
             <tr><th>部費</th><td>月額 1,000円</td></tr>
             <tr><th>遠征費</th><td>未定（目安が決まり次第掲載します）</td></tr>
-            <tr><th>ユニフォーム</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
-            <tr><th>ジャージ</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
-            <tr><th>ウインドブレーカー</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
-            <tr><th>長袖</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
-            <tr><th>Tシャツ</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
-            <tr><th>ポロシャツ</th><td>自己購入（金額は未定）／採寸：個別に連絡します</td></tr>
+            <tr><th>ユニフォーム</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
+            <tr><th>ジャージ</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
+            <tr><th>ウインドブレーカー</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
+            <tr><th>長袖</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
+            <tr><th>Tシャツ</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
+            <tr><th>ポロシャツ</th><td>自己購入（金額は決まり次第連絡します）／採寸：個別に連絡します</td></tr>
           </table>
         </div>
       </section>
@@ -567,20 +571,20 @@
         <p class="faq-group">入学前・許可について</p>
         <details class="faq"><summary>このページは誰向けですか？</summary><div class="a"><p>スポーツ推薦で羽衣国際大学に合格し、女子駅伝部に入部する新入生向けの案内です。すでにスポーツ推薦で合格している人を対象に、入学前の手続きと3月の練習参加の準備をまとめています。</p></div></details>
         <details class="faq"><summary>3月から練習に参加できますか？</summary><div class="a"><p>高校の学校長の許可・顧問の許可・スポーツ安全保険の加入、この3つがそろえば参加できます。そろわない場合は見学のみとなります。</p></div></details>
-        <details class="faq"><summary>許可はどうやって取ればいいですか？</summary><div class="a"><p>まず高校の顧問の先生に相談し、大学が用意する依頼文を渡してください。顧問の先生を通じて学校長の許可を受け、許可書のコピーを大学へ提出します。流れは<a href="#permit">項目4</a>にまとめています。</p></div></details>
-        <details class="faq"><summary>保険料はいくらですか？いつ払いますか？</summary><div class="a"><p>スポーツ安全保険の掛金は1人年額2,000円です。入学前は自己負担となりますが、入学後は学友会費から支払われるため、学生の個人負担はありません。入学前の分は、大学チームで一括手続きをするため、申込と掛金は初回参加日の1週間前までに済ませてください。</p></div></details>
+        <details class="faq"><summary>許可はどうやって取ればいいですか？</summary><div class="a"><p>まず高校の顧問の先生に相談し、大学が用意する依頼文を渡してください。顧問の先生を通じて学校長の許可を受けてください。流れは<a href="#permit">項目4</a>にまとめています。</p></div></details>
+        <details class="faq"><summary>保険料はいくらですか？いつ払いますか？</summary><div class="a"><p>スポーツ安全保険の掛金は1人年額2,000円です。入学前は自己負担となりますが、入学後は学友会費から支払われるため、学生の個人負担はありません。入学前の分は、大学チームで一括手続きをするため、申込と掛金は初回参加日の1週間前までに済ませてください。支払い方法は決まり次第連絡します。</p></div></details>
         <details class="faq"><summary>3月に加入すると保険料が二重になると聞きました</summary><div class="a"><p>保険期間は年度単位（4月1日〜翌年3月31日）のため、3月に加入した分は3月31日で終了し、4月から次年度分が必要になります。ただし、入学前（3月分）は自己負担ですが、入学後（4月分以降）は学友会費から支払われるため、学生が個人で二重に負担することはありません。月割りはありません。</p></div></details>
         <details class="faq"><summary>保険はいつから効きますか？</summary><div class="a"><p>掛金を支払った翌日の0時からです。前日に申し込んでも初回練習には間に合わないため、締切を参加の1週間前に設定しています。</p></div></details>
 
         <p class="faq-group">練習について</p>
-        <details class="faq"><summary>初回練習はいつ・どこですか？</summary><div class="a"><p>3月から、許可と保険がそろった人順に参加できます。具体的な日時と場所は未定で、決まり次第このページと公式LINEで連絡します。</p></div></details>
+        <details class="faq"><summary>初回練習はいつ・どこですか？</summary><div class="a"><p>3月から、許可と保険がそろった人順に参加できます。具体的な日時と場所は未定で、決まり次第このページとメールで連絡します。</p></div></details>
         <details class="faq"><summary>練習には何を持っていけばいいですか？</summary><div class="a"><p>ランニングシューズ、練習着、着替え、タオル、飲み物、防寒着です。3月は冷えるので防寒着を忘れずに。<a href="#practice">項目7</a>に一覧があります。</p></div></details>
-        <details class="faq"><summary>練習を休む・遅れる場合はどうすればいいですか？</summary><div class="a"><p>分かった時点で公式LINEで監督へ連絡してください。当日の体調不良も、無理をせず先に連絡してください。</p></div></details>
-        <details class="faq"><summary>シューズやウェアに指定はありますか？</summary><div class="a"><p>ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点は、すべて自己購入です。金額・購入方法は決まり次第<a href="#cost">項目10</a>に掲載します。それまでは手持ちのもので大丈夫です。</p></div></details>
+        <details class="faq"><summary>練習を休む・遅れる場合はどうすればいいですか？</summary><div class="a"><p>分かった時点で電話またはメールで監督へ連絡してください。当日の体調不良も、無理をせず先に連絡してください。</p></div></details>
+        <details class="faq"><summary>シューズやウェアに指定はありますか？</summary><div class="a"><p>ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点は、すべて自己購入です。金額は決まり次第連絡します。それまでは手持ちのもので大丈夫です。</p></div></details>
         <details class="faq"><summary>ウェアの採寸はいつ・どのようにしますか？</summary><div class="a"><p>ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点すべてが対象です。採寸については個別に連絡します。</p></div></details>
 
         <p class="faq-group">寮・食事について</p>
-        <details class="faq"><summary>入寮日はいつですか？</summary><div class="a"><p>入寮に関してはスポーツ振興課と打合せを行いますので、ご連絡ください。入寮日は未定です。決まり次第このページに掲載し、公式LINEでも連絡します。</p></div></details>
+        <details class="faq"><summary>入寮日はいつですか？</summary><div class="a"><p>入寮に関してはスポーツ振興課と打合せを行いますので、ご連絡ください。入寮日は未定です。決まり次第このページに掲載し、メールでも連絡します。</p></div></details>
         <details class="faq"><summary>入寮について相談したい場合は？</summary><div class="a"><p>入寮に関してはスポーツ振興課と打合せを行いますので、ご連絡ください。</p></div></details>
         <details class="faq"><summary>寮の食事はどうなりますか？</summary><div class="a"><p>寮では自炊が中心です。無理なく続けられる形を一緒に作っていきます。詳しくは入寮案内でお知らせします。</p></div></details>
 
@@ -589,7 +593,7 @@
         <details class="faq"><summary>練習中にケガをしたらどうなりますか？</summary><div class="a"><p>まず監督に知らせてください。スポーツ安全保険の補償対象となる場合があります。3月の参加に保険加入が必須なのはこのためです。</p></div></details>
 
         <p class="faq-group">保護者の方へ</p>
-        <details class="faq"><summary>入学前にかかる費用を教えてください</summary><div class="a"><p>スポーツ安全保険の掛金 年額2,000円（入学前は自己負担です。入学後は学友会費から支払われるため、学生の個人負担はありません）と、部費 月額1,000円のほか、ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点はすべて自己購入です（金額は未定）。遠征費などは決まり次第<a href="#cost">項目10</a>に掲載します。</p></div></details>
+        <details class="faq"><summary>入学前にかかる費用を教えてください</summary><div class="a"><p>スポーツ安全保険の掛金 年額2,000円（入学前は自己負担です。入学後は学友会費から支払われるため、学生の個人負担はありません）と、部費 月額1,000円のほか、ユニフォーム・ジャージ・ウインドブレーカー・長袖・Tシャツ・ポロシャツの6点はすべて自己購入です（金額は決まり次第連絡します）。遠征費などは決まり次第<a href="#cost">項目10</a>に掲載します。</p></div></details>
         <details class="faq"><summary>質問はどこからできますか？</summary><div class="a"><p>監督 辻 和哉へ、電話またはメールでお願いします（電話 <a href="tel:08024551221">080-2455-1221</a>／メール <a href="mailto:ktsuji@hagoromo.ac.jp">ktsuji@hagoromo.ac.jp</a>）。本名と質問内容を伝えてください。回答の目安は2日以内です。ケガなど緊急の連絡は電話でお願いします。なお、入学後は連絡の窓口が選手対応のホームページとチームLINEに変更になります。</p></div></details>
       </section>
 
